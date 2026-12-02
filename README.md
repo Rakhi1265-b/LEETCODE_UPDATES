@@ -18,4 +18,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
+## Two Pointers
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
+## String
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
+## Stack
+|  |
+| ------- |
+| [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 <!---LeetCode Topics End-->
