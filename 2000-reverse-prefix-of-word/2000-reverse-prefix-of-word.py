@@ -12,7 +12,6 @@ class Solution:
                break
             k.append(i)
         k=k[::-1]
-        # print(k)
         for j in range(p,len(word)):
             k.append(word[j])
         word="".join(k)
