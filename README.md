@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
+| [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
+| [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -28,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
+| [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 ## Stack
