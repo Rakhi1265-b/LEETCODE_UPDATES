@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
+| [0724-find-pivot-index](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0724-find-pivot-index) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
@@ -59,4 +60,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
+| [0724-find-pivot-index](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
