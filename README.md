@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
@@ -71,9 +72,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0050-powx-n) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0050-powx-n) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
