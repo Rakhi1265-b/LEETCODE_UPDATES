@@ -68,4 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
+## Math
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0050-powx-n) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
