@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
+| [3110-score-of-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3110-score-of-a-string) |
 ## Stack
 |  |
 | ------- |
