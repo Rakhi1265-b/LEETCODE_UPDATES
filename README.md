@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0125-valid-palindrome) |
 | [0541-reverse-string-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
+| [1768-merge-strings-alternately](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 ## String
 |  |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1768-merge-strings-alternately](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 | [3110-score-of-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3110-score-of-a-string) |
 ## Stack
