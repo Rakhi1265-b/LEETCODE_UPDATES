@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0050-powx-n) |
+| [0263-ugly-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0263-ugly-number) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 ## Recursion
 |  |
