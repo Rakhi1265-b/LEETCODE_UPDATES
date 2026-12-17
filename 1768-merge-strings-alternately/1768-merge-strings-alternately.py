@@ -7,7 +7,7 @@ class Solution:
         for i in range(m):
             k.append(word1[i])
             k.append(word2[i])
-        print(k)
+        # print(k)
         if m<len(word1):
             k.extend(word1[m:])
         if m<len(word2):
