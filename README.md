@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0724-find-pivot-index) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
