@@ -12,8 +12,8 @@ class Solution:
                 k.append(i)
             elif not(i.isalnum()):
                 l.append(i)
-        print(k)
-        print(l)
+        # print(k)
+        # print(l)
         k=k[::-1]
         l=l[::-1]
         ans=[]
