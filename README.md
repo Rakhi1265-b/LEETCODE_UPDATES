@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0724-find-pivot-index) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
+| [0283-move-zeroes](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
