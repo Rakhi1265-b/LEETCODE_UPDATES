@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
 |  |
 | ------- |
