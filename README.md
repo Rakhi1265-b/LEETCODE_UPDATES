@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
 | [1768-merge-strings-alternately](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## String
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1768-merge-strings-alternately) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 | [3110-score-of-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3110-score-of-a-string) |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -108,4 +110,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
+## Simulation
+|  |
+| ------- |
+| [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 <!---LeetCode Topics End-->
