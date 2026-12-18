@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
+| [3945-digit-frequency-score](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3945-digit-frequency-score) |
 ## Sorting
 |  |
 | ------- |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0263-ugly-number) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
+| [3945-digit-frequency-score](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3945-digit-frequency-score) |
 ## Recursion
 |  |
 | ------- |
