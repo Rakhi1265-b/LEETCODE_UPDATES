@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3842-toggle-light-bulbs) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Bit Manipulation
 |  |
@@ -29,12 +30,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3945-digit-frequency-score) |
 ## Sorting
 |  |
 | ------- |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
