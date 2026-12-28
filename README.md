@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0053-maximum-subarray) |
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0041-first-missing-positive](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0041-first-missing-positive) |
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
