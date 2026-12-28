@@ -44,9 +44,8 @@ class Solution:
         #         return m
         # else:
         #     return maxi+1
-        s = set(nums)
-        m = 1
+        s=set(nums)
+        m=1
         while m in s:
             m += 1
-
         return m
