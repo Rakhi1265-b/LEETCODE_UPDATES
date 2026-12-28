@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
@@ -143,4 +145,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0319-bulb-switcher) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
