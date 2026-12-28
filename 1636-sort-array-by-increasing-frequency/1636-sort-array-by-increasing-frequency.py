@@ -1,5 +1,15 @@
 class Solution:
     def frequencySort(self, nums: list[int]) -> list[int]:
+        f={}
+        for i in nums:
+            if i in f:
+                f[i]+=1
+            else:
+                f[i]=1
+        nums.sort(key=lambda x:(f[x],-x))
+        return nums
+                
+
 
         # freq = {}
 
@@ -26,19 +36,20 @@ class Solution:
         #         result.append(x)
 
         # return result
-        freq = {}
+    #     freq = {}
 
-    # Count frequency
-        for i in nums:
-            if i in freq:
-                freq[i] += 1
-            else:
-                freq[i] = 1
+    # # Count frequency
+    #     for i in nums:
+    #         if i in freq:
+    #             freq[i] += 1
+    #         else:
+    #             freq[i] = 1
 
-        # Sort based on frequency and value
-        nums.sort(key=lambda x: (freq[x], -x))
+    #     # Sort based on frequency and value
+    #     nums.sort(key=lambda x: (freq[x], -x))
 
-        return nums
+    #     return nums
+
 
         
         
