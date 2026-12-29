@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0041-first-missing-positive](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0041-first-missing-positive) |
+| [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
@@ -85,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
 | [2000-reverse-prefix-of-word](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/2000-reverse-prefix-of-word) |
 ## Sliding Window
 |  |
@@ -108,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0053-maximum-subarray) |
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
 ## Math
@@ -157,4 +161,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0680-valid-palindrome-ii) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
