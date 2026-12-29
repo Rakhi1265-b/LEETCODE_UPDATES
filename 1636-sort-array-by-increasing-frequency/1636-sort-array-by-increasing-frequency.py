@@ -8,6 +8,29 @@ class Solution:
                 f[i]=1
         nums.sort(key=lambda x:(f[x],-x))
         return nums
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        # f={}
+        # for i in nums:
+        #     if i in f:
+        #         f[i]+=1
+        #     else:
+        #         f[i]=1
+        # nums.sort(key=lambda x:(f[x],-x))
+        # return nums
                 
 
 
@@ -49,6 +72,7 @@ class Solution:
     #     nums.sort(key=lambda x: (freq[x], -x))
 
     #     return nums
+
 
 
         
