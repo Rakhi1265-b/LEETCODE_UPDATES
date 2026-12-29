@@ -10,7 +10,7 @@ class Solution:
                 l-=1
                 s+=1
             return True
-        m=set(s)
+        # m=set(s)
         if palin(s):
             return True
         else:
