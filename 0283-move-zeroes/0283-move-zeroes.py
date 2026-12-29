@@ -3,6 +3,14 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
+        nzi=0
+        for zi in range(len(nums)):
+            if nums[zi]!=0:
+                nums[nzi],nums[zi]=nums[zi],nums[nzi]
+                nzi+=1
+        return nums
+            
+
         # b=[]
         # c=0
         # for i in range(len(nums)-1,-1,-1):
@@ -17,5 +25,6 @@ class Solution:
             if nums[i]!=0:
                 nums[nzi],nums[i]=nums[i],nums[nzi]
                 nzi+=1
+                # print(nums)
         
        
