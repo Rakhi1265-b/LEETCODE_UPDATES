@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
+| [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0283-move-zeroes) |
 | [0724-find-pivot-index](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0724-find-pivot-index) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0041-first-missing-positive) |
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
+| [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
 | [0567-permutation-in-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0567-permutation-in-string) |
 | [0929-unique-email-addresses](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0929-unique-email-addresses) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
+| [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
 | [3731-find-missing-elements](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3731-find-missing-elements) |
@@ -171,4 +174,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
+## Counting
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
