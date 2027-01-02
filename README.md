@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0075-sort-colors) |
 | [0120-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0120-triangle) |
 | [0136-single-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0136-single-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0209-minimum-size-subarray-sum) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0075-sort-colors) |
 | [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/1636-sort-array-by-increasing-frequency) |
 | [3024-type-of-triangle](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/3024-type-of-triangle) |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0151-reverse-words-in-a-string) |
 | [0202-happy-number](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0202-happy-number) |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0075-sort-colors) |
 ## Greedy
 |  |
 | ------- |
@@ -182,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0229-majority-element-ii) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Rakhi1265-b/LEETCODE_UPDATES/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
